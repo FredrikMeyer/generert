@@ -9,7 +9,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: Prepare java
         uses: actions/setup-java@v6.1.0
@@ -34,7 +34,7 @@ jobs:
       #   run: |
       #     CI_RUN=true DISPLAY=':99.0' lein run pillars
       - name: Install clj-kondo
-        uses: DeLaGuardo/setup-clj-kondo@afc83dbbf4e7e32e04649e29dbf30668d30e9e3e
+        uses: DeLaGuardo/setup-clj-kondo@master
         with:
           version: '2026.10.26'
       - name: Lint

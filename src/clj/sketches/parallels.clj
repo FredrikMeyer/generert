@@ -80,7 +80,7 @@
       3
       (scale-to-center [[850 50] [50 50]] scale-factor))))
 
-(defn draw []
+(defn draw [_]
   (q/stroke-weight 1)
   (q/stroke 100 15)
 
@@ -140,7 +140,7 @@
 (defn draw-state [state]
   (q/background 0)
   (time (draw))
-  (draw)
+  (draw nil)
   ;; (println "Done")
   (q/no-loop)
 

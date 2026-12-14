@@ -25,7 +25,7 @@
     (let [pnt (gtl/point-on-line p1 p2 (rand))]
       (apply q/point pnt))))
 
-(defn draw []
+(defn draw [_]
   (comment
     (doseq [t (range 0 1 0.01)]
       (apply q/point (gtl/point-on-line [100 100] [300 300] t))))
@@ -41,7 +41,7 @@
 
 (defn draw-state [_]
   (q/background 0)
-  (time (draw))
+  (time (draw nil))
   (println "Done")
   (q/no-loop))
 

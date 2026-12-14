@@ -77,7 +77,7 @@
 
   (q/pop-style))
 
-(defn draw []
+(defn draw [_]
   ;; Your drawing here
   (draw-ground)
   ;;
@@ -106,7 +106,7 @@
 
 (defn draw-state [_]
   (q/background 0)
-  (time (draw))
+  (time (draw nil))
   (println "Done.")
   (q/no-loop))
 

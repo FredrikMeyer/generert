@@ -30,7 +30,7 @@
     (doseq [_ (range 1 n-lines)]
       (random-line-circle r))))
 
-(defn draw []
+(defn draw [_]
   (comment
     (q/with-translation [-220 -220]
       (central-piece 25 201 500))
@@ -53,7 +53,7 @@
 
 (defn draw-state [state]
   (q/background 0)
-  (time (draw))
+  (time (draw nil))
   (println "Done")
   (q/no-loop))
 

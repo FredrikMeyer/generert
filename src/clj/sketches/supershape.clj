@@ -40,7 +40,7 @@
 
         (q/end-shape :close)))))
 
-(defn draw []
+(defn draw [_]
   ;; Your drawing here
   (q/translate (* 0.5 w) (* 0.5 h))
   (draw-super-shape))
@@ -50,7 +50,7 @@
 
 (defn draw-state [_]
   (q/background 0)
-  (time (draw))
+  (time (draw nil))
   (println "Done")
   (q/no-loop))
 

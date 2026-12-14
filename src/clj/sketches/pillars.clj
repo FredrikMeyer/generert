@@ -29,7 +29,7 @@
         std 1]
     (fn [x] (* (f x) (gaussian mean std x)))))
 
-(defn draw []
+(defn draw [_]
   ;; Your drawing here
   ;; pillar-x lines pillar-y
   (q/fill 100 10)
@@ -68,7 +68,7 @@
 (defn draw-state [_]
   (q/background 0)
   ;; (time (draw))
-  (draw)
+  (draw nil)
   (q/start-loop)
   ;; (println "Done")
   (q/no-loop))

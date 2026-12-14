@@ -146,12 +146,10 @@
   ;; (println "Done")
 
   (q/no-loop)
-
   )
 
-#_{:clj-kondo/ignore [:clojure-lsp/unused-public-var]}
 (defn sketch []
-  (q/defsketch #_:clj-kondo/ignore marching-squares
+  (q/defsketch marching-squares
     :title "You spin my circle right round"
     :size [w h]
     :setup setup

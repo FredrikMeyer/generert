@@ -21,7 +21,7 @@
         y (fr/grand (* 0.5 w) 100)]
     (s/point x y)))
 
-(defn draw []
+(defn draw [_]
   (q/background 100)
   (q/stroke 0 100)
   (let [pts (repeatedly 1000 random-pt)
@@ -44,7 +44,7 @@
 
 (defn draw-state [_]
   (q/background 0)
-  (time (draw))
+  (time (draw nil))
   (println "Done")
   (q/no-loop))
 

@@ -42,9 +42,7 @@
           (recur (dec c) (conj lines l))))
       lines)))
 
-(defn draw []
-  
-
+(defn draw [_]
   (doseq [l (many-nonintersecting-lines 100000)]
     (q/stroke-weight (/ (sh/line-segment-length l) (* 0.05 w)))
     (sh/draw l)))
@@ -52,15 +50,15 @@
 (defn update-state [state]
   state)
 
-(defn draw-state [state]
+(defn draw-state [_]
   (q/background 0)
-  (time (draw))
+  (time (draw nil))
   (println "Done")
   (q/no-loop))
 
-#_{:clj-kondo/ignore [:clojure-lsp/unused-public-var]}
+#_{:clojure-lsp/ignore [:clojure-lsp/unused-public-var]}
 (defn sketch []
-  (q/defsketch #_:clj-kondo/ignore mysketch
+  (q/defsketch mysketch
     :title "You spin my circle right round"
     :size [w h]
     :setup setup

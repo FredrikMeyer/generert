@@ -47,7 +47,7 @@
 (defn point-to-walker [[x y]]
   {:x x :y y :goal [(/ w 2) (/ h 2)]})
 
-(defn draw []
+(defn draw [_]
   (q/stroke 100 10)
   (q/stroke-weight 2)
   (q/no-fill)
@@ -63,7 +63,7 @@
 (defn draw-state [state]
   (println "Drawing")
   (q/background 0)
-  (time (draw))
+  (time (draw _))
   ;; (draw)
   (q/start-loop)
   (println "Done")

@@ -69,7 +69,7 @@
                               (inside-quadrant? center radius (- (* 0.5 Math/PI) 1.3) (* 1.5 Math/PI) pt))))
           (q/line pt scaled))))))
 
-(defn draw []
+(defn draw [_]
 
   (let [square-diameter 700
         border (- cx (* 0.5 square-diameter))
@@ -113,14 +113,13 @@
 
 (defn draw-state [state]
   (q/background 0)
-  (draw)
+  (draw state)
   ;; (time (draw))
   (println "Done")
   (q/no-loop))
 
-#_{:clj-kondo/ignore [:clojure-lsp/unused-public-var]}
 (defn sketch []
-  (q/defsketch #_:clj-kondo/ignore texture
+  (q/defsketch texture
     :title "You spin my circle right round"
     :size [w h]
     :setup setup

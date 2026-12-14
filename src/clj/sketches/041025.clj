@@ -9,6 +9,8 @@
 (def w 700)
 (def h 700)
 
+;; forsøk på manuell delaunay
+
 (defn setup []
   (q/color-mode :hsb 100 100 100 100)
   ;; (q/stroke 100 10)
@@ -38,7 +40,7 @@
               (recur (rest pts) curr curr-dist)
               (recur (rest pts) cand cand-dist))))))))
 
-(defn draw []
+(defn draw [_]
   ;; (q/stroke 100)
   (q/stroke-weight 1)
 
@@ -63,13 +65,12 @@
 
 (defn draw-state [_]
   (q/background 0)
-  (time (draw))
+  (time (draw nil))
   (println "Done")
   (q/no-loop))
 
-#_{:clj-kondo/ignore [:clojure-lsp/unused-public-var]}
 (defn sketch []
-  (q/defsketch #_:clj-kondo/ignore chaikin
+  (q/defsketch chaikin
     :title "You spin my circle right round"
     :size [w h]
     :setup setup
